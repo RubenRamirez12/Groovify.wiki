@@ -54,16 +54,51 @@
     * I can view my playlists on a sidebar.
       * So that I can listen to the music that i want.
 
-### Updating FauxTweets
+### Updating Albums
 
 * As a logged in user, I want to be able to edit my playlist by clicking an Edit button associated with the playlist in the playlist menu.
   * When I'm on the `/playlist/:id` page:
     * I can click "Edit" to make permanent changes to playlist I have created.
       * So that I can fix any errors I make in my playlist.
 
-### Deleting FauxTweets
+### Deleting Playlists
 
 * As a logged in user, I want to be able to delete my playlist by clicking a Delete button associated with the playlist inside the playlist page.
   * When I'm on the `/playlist/:id` pages:
     * I can click "Delete" to permanently delete a playlist I have created.
-      * So that when I realize i don't listen to a playlist anymore, i can delete it..
+      * So that when I realize i don't listen to a playlist anymore, i can delete it.
+
+## Albums
+
+### Create Albums
+
+* As a logged in user, I want to be able to create a Album.
+  * When I'm on the `/` page:
+    * I can create a new named albums.
+      * So that I can publish songs that I made.
+
+* As a logged in user, I want to be able to create a song.
+  * When I'm on the `/album/:id` page:
+    * I can create a new songs.
+      * So that I can upload songs that I made.
+
+### Viewing Albums
+
+* As a logged in user, I want to be able to see albums that have been made.
+  * When I'm on the `/` page:
+    * I can view my albums on the main section.
+      * So that I can listen to the music that i want.
+
+### Updating Albums
+
+* As a logged in user, I want to be able to edit my album by clicking an Edit button associated with the album in the album menu.
+  * When I'm on the `/album/:id` page:
+    * I can click "Edit" to make permanent changes to album I have created.
+      * So that I can fix any errors I make in my album information.
+
+### Deleting Albums
+
+* As a logged in user, I want to be able to delete my album by clicking a Delete button associated with the album inside the album page.
+  * When I'm on the `/album/:id` pages:
+    * I can click "Delete" to permanently delete a album I have created.
+      * So that when I realize I don't like what i published i can remove it.
