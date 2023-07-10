@@ -1,4 +1,5 @@
 * MVP List
+
 Groovify, a Spotify clone, is a song streaming app that is used to listen to music from artists around the world.
 
 ## 1.) New Account creation, log in, log out, and demo login.
