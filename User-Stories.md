@@ -38,6 +38,37 @@
     * I can log out of my account and be redirected to a page displaying recent FauxTweets.
       * So that I can easily log out to keep my information secure.
 
+## Songs
+
+### Create Songs
+
+* As a logged in user, I want to be able to create a song.
+  * When I'm on the `/` page:
+    * I can create a new Song in a single or a album.
+      * So that I can store songs that I like.
+
+### Viewing Songs
+
+* As a logged in user, I want to be able to see songs/albums that have been made.
+  * When I'm on the `/` page:
+    * I can view my songs/albums on the main section of the page.
+      * So that I can listen to the music that i want.
+
+### Updating Songs
+
+* As a logged in user, I want to be able to edit my Song by clicking an Edit button associated with the song in the single/album menu.
+  * When I'm on the `/album/:id` page:
+    * I can click "Edit" to make permanent changes to song I have created.
+      * So that I can fix any errors I make in my playlist.
+
+### Deleting Song
+
+* As a logged in user, I want to be able to delete my playlist by clicking a Delete button associated with the song inside the single/album page.
+  * When I'm on the `/album/:id` pages:
+    * I can click "Delete" to permanently delete a song I have created.
+      * So that when I realize i dont like a song ive made anymore, i can delete it.
+
+
 ## Playlists
 
 ### Create Playlists
