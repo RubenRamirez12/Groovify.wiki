@@ -59,11 +59,11 @@
 * As a logged in user, I want to be able to edit my Song by clicking an Edit button associated with the song in the single/album menu.
   * When I'm on the `/album/:id` page:
     * I can click "Edit" to make permanent changes to song I have created.
-      * So that I can fix any errors I make in my playlist.
+      * So that I can fix any errors I make in my song details.
 
 ### Deleting Song
 
-* As a logged in user, I want to be able to delete my playlist by clicking a Delete button associated with the song inside the single/album page.
+* As a logged in user, I want to be able to delete my song by clicking a Delete button associated with the song inside the single/album page.
   * When I'm on the `/album/:id` pages:
     * I can click "Delete" to permanently delete a song I have created.
       * So that when I realize i dont like a song ive made anymore, i can delete it.
