@@ -2,7 +2,7 @@
 
 Groovify, a Spotify clone, is a song streaming app that is used to listen to music from artists around the world.
 
-## 1.) New Account creation, log in, log out, and demo login.
+## 0.) New Account creation, log in, log out, and demo login.
 
 * Users can sign up, log in, and log out.
 * Users can log in aa demo account.
@@ -10,7 +10,7 @@ Groovify, a Spotify clone, is a song streaming app that is used to listen to mus
 * Logged out users are directed to the main page without options.
 * Navigating to a page where the user is not authorized or the page doesn't exist returns the user to the main page.
 
-## 2.)Songs
+## 1.)Songs
 
 * Logged in users can create a new song.
 * Logged in users can delete a song.
@@ -18,19 +18,23 @@ Groovify, a Spotify clone, is a song streaming app that is used to listen to mus
 * Logged in users can view their songs in their created albums.
 * Logged in users can create songs as singles or part of an album.
 
-## 3.)Playlists
+## 2.)Playlists
 
 * Logged in users can create a new playlist.
 * Logged in users can add songs to their playlists.
 * Logged in users can edit their playlists and remove unwanted songs.
 * Logged in users can delete their playlist.
 
-## 4.)Albums
+## 3.)Albums
 
 * Logged in users can create a new album.
 * Logged in users can add songs to their albums.
 * Logged in users can edit their albums and remove unwanted songs.
 * Logged in users can delete their albums.
 
+
+## 4.)Likes
+## 5.)Search
+## 6.)Friends
 
 
