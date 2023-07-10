@@ -85,7 +85,7 @@
     * I can view my playlists on a sidebar.
       * So that I can listen to the music that i want.
 
-### Updating Albums
+### Updating Playlists
 
 * As a logged in user, I want to be able to edit my playlist by clicking an Edit button associated with the playlist in the playlist menu.
   * When I'm on the `/playlist/:id` page:
