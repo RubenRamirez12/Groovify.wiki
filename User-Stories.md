@@ -38,6 +38,41 @@
     * I can log out of my account and be redirected to a page displaying recent FauxTweets.
       * So that I can easily log out to keep my information secure.
 
+## Albums
+
+### Create Albums
+
+* As a logged in user, I want to be able to create a Album.
+  * When I'm on the `/` page:
+    * I can create a new named albums.
+      * So that I can publish songs that I made.
+
+* As a logged in user, I want to be able to create a song.
+  * When I'm on the `/album/:id` page:
+    * I can create a new songs.
+      * So that I can upload songs that I made.
+
+### Viewing Albums
+
+* As a logged in user, I want to be able to see albums that have been made.
+  * When I'm on the `/` page:
+    * I can view my albums on the main section.
+      * So that I can listen to the music that i want.
+
+### Updating Albums
+
+* As a logged in user, I want to be able to edit my album by clicking an Edit button associated with the album in the album menu.
+  * When I'm on the `/album/:id` page:
+    * I can click "Edit" to make permanent changes to album I have created.
+      * So that I can fix any errors I make in my album information.
+
+### Deleting Albums
+
+* As a logged in user, I want to be able to delete my album by clicking a Delete button associated with the album inside the album page.
+  * When I'm on the `/album/:id` pages:
+    * I can click "Delete" to permanently delete a album I have created.
+      * So that when I realize I don't like what i published i can remove it.
+
 ## Songs
 
 ### Create Songs
@@ -99,37 +134,3 @@
     * I can click "Delete" to permanently delete a playlist I have created.
       * So that when I realize i don't listen to a playlist anymore, i can delete it.
 
-## Albums
-
-### Create Albums
-
-* As a logged in user, I want to be able to create a Album.
-  * When I'm on the `/` page:
-    * I can create a new named albums.
-      * So that I can publish songs that I made.
-
-* As a logged in user, I want to be able to create a song.
-  * When I'm on the `/album/:id` page:
-    * I can create a new songs.
-      * So that I can upload songs that I made.
-
-### Viewing Albums
-
-* As a logged in user, I want to be able to see albums that have been made.
-  * When I'm on the `/` page:
-    * I can view my albums on the main section.
-      * So that I can listen to the music that i want.
-
-### Updating Albums
-
-* As a logged in user, I want to be able to edit my album by clicking an Edit button associated with the album in the album menu.
-  * When I'm on the `/album/:id` page:
-    * I can click "Edit" to make permanent changes to album I have created.
-      * So that I can fix any errors I make in my album information.
-
-### Deleting Albums
-
-* As a logged in user, I want to be able to delete my album by clicking a Delete button associated with the album inside the album page.
-  * When I'm on the `/album/:id` pages:
-    * I can click "Delete" to permanently delete a album I have created.
-      * So that when I realize I don't like what i published i can remove it.
